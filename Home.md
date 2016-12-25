@@ -9,11 +9,15 @@ hole domain.
 Download library from: [SimpleFormStorage.js](https://github.com/zajicek/simpleFormStorage/blob/master/SimpleFormStorage.js)
 
 ## Example 
-`<script src="https://raw.githubusercontent.com/zajicek/simpleFormStorage/master/SimpleFormStorage.js"></script>`
+`<script src="https://raw.githubusercontent.com/zajicek/simpleFormStorage/master/SimpleFormStorage.js">`
+
+`</script>`
+
 `<script>`
 
 `initSFS(3) //form data will be save for next 3 days`
 
+           //feel free to use $(window).load(function() {initSFS(5)}) or $(document).ready... for better controll
 `</script>`
 
 `<html>`
